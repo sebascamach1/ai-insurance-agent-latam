@@ -1,0 +1,6 @@
+[
+  {"name":"Cliente Demo 1","goal_defined":true,"budget_ready":true,"requested_call":true,"recent_reply":true},
+  {"name":"Cliente Demo 2","goal_defined":true,"budget_ready":false,"requested_call":false,"recent_reply":true},
+  {"name":"María Demo","goal_defined":false,"budget_ready":false,"requested_call":false,"recent_reply":false},
+  {"name":"Carlos Demo","goal_defined":true,"budget_ready":false,"requested_call":false,"recent_reply":false}
+]
